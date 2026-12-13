@@ -2,11 +2,7 @@ import './App.css'
 import { useState, useEffect } from 'react'
 import TaskForm from './TaskForm'
 import TaskList from './TaskList'
-const startingTasks = [
-  { id: 1, text: "task 1", isCompleted: true },
-  { id: 2, text: "task 2", isCompleted: false },
-  { id: 3, text: "task 3", isCompleted: true },
-]
+
 function App() {
   const [tasks, setTasks] = useState(() => {
     const savedTask = localStorage.getItem("tasks")
