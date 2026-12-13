@@ -17,10 +17,13 @@ function App() {
     }
     setTasks([...tasks, newTask])
   }
+  function deleteTask(idDeleteTask){
+    setTasks(tasks.filter(task => task.id !== idDeleteTask))
+  }
   return (
     <>
       <h1>todo react</h1>
-      <TaskList tasks={tasks} />
+      <TaskList tasks={tasks} onDelete={deleteTask} />
       <TaskForm onAdd={addTask} />
     </>
   )

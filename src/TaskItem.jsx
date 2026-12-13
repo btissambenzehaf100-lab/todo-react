@@ -1,6 +1,9 @@
-function TaskItem({ task }) {
+function TaskItem({ task, onDelete }) {
     return (
-        <li>{task.text}</li>
+        <li>
+            {task.text}
+            <button onClick={() => onDelete(task.id)}>Delete</button>
+        </li>
     )
 }
 export default TaskItem;
