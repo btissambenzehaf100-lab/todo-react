@@ -1,16 +1,52 @@
-# React + Vite
+# Todo react app
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Description
 
-Currently, two official plugins are available:
+This app provides a minimal to do list form to set daily tasks
+it can be used  for anyone who wants to organize their day.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Screenshot
 
-## React Compiler
+![todoApp-homepage](screenshots/home.jpg)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Getting started
 
-## Expanding the ESLint configuration
+1. Clone the repository:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone https://github.com/btissambenzehaf100-lab/todo-react.git
+cd todo-react
+```
+
+2. Install the dependencies:
+
+```bash
+npm install
+```
+
+3. Start the app:
+
+```bash
+npm run dev
+```
+
+4. Open the address shown in the terminal (usually `http://localhost:5173`).
+
+## What i learned
+
+During the process i learned how to split a page into components and send props, state with `useState`,`useEffect` with localStorage.
+
+## Features
+
+- add a task (as many as you want)
+- toggle a task when it's done 
+- delete a task if you want to remove it from the task list. 
+
+## Used technologies
+
+Built with React, Vite, JavaScript and CSS .
+
+## Author
+
+By Btissam Benzehaf 
+[Github link](https://github.com/btissambenzehaf100-lab)
