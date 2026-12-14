@@ -11,8 +11,8 @@ function TaskForm({onAdd}) {
         setEnterTask("")
     }
     return (
-        <form onSubmit={handlesubmit}>
-            <label htmlFor="enterTask">Enter your task</label>
+        <form className="TaskForm" onSubmit={handlesubmit}>
+            <label htmlFor="enterTask">Enter your task : </label>
             <input  id="enterTask" value={enterTask} onChange={(e) => setEnterTask(e.target.value)} />
             <button type="submit">Add task</button>        
             </form>

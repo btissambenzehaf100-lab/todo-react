@@ -2,8 +2,8 @@ function TaskItem({ task, onDelete, onToggle }) {
     return (
         <li className={task.isCompleted ? "done" : ""}>
             {task.text}
-            <button onClick={() => onDelete(task.id)}>Delete</button>
-            <input type="checkbox" checked={task.isCompleted} onChange={() => onToggle(task.id)} />
+            <button className="taskItemButton" onClick={() => onDelete(task.id)}>Delete</button>
+            <input className="checkboxInput" type="checkbox" checked={task.isCompleted} onChange={() => onToggle(task.id)} />
         </li>
     )
 }

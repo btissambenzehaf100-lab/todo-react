@@ -30,11 +30,10 @@ function App() {
     )
   }
   return (
-    <>
-      <h1>todo react</h1>
+    <div>
+      <h1>To Do List</h1>
       <TaskList tasks={tasks} onDelete={deleteTask} onToggle={toggleTask} />
       <TaskForm onAdd={addTask} />
-    </>
-  )
-}
+    </div>
+  )}
 export default App

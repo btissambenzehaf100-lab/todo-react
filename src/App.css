@@ -2,3 +2,92 @@
     text-decoration: line-through;
     color: gray;
 }
+
+:root {
+    --main-color: #2f5d50;
+    --text-color: #1f2937;
+    --bg-color: #f3f4f6;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+}
+
+.app {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 0 16px;
+}
+
+.TaskForm {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.TaskForm input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+}
+
+.TaskForm button {
+    padding: 8px 16px;
+    background-color: var(--main-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.TaskList {
+    list-style: none;
+    padding: 0;
+}
+
+.TaskList li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px;
+    margin-bottom: 8px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.TaskList li.done {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.taskItemButton {
+    margin-left: auto;
+    background-color: #cfe3da;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: black;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+:focus-visible {
+    outline: 2px solid var(--main-color);
+    outline-offset: 2px;
+}
+
+.checkboxInput {
+    accent-color: #2f5d50;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    margin-right: 8px;
+}
