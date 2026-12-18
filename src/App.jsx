@@ -1,33 +1,42 @@
-import './App.css'
-import { useState, useEffect } from 'react'
-import TaskForm from './TaskForm'
-import TaskList from './TaskList'
+import "./App.css";
+import { useState, useEffect } from "react";
+import TaskForm from "./TaskForm";
+import TaskList from "./TaskList";
 
 function App() {
   const [tasks, setTasks] = useState(() => {
-    const savedTask = localStorage.getItem("tasks")
-    return savedTask ? JSON.parse(savedTask) : []
-  })
-  useEffect(() =>{
-    localStorage.setItem("tasks", JSON.stringify(tasks))
-  },[tasks])
+    try {
+      const savedTask = localStorage.getItem("tasks");
+      return savedTask ? JSON.parse(savedTask) : [];
+    } catch {
+      return [];
+    }
+  });
+  useEffect(() => {
+    localStorage.setItem("tasks", JSON.stringify(tasks));
+  }, [tasks]);
+
   function addTask(text) {
     const newTask = {
       id: Date.now(),
       text: text,
       isCompleted: false,
-    }
-    setTasks([...tasks, newTask])
+    };
+    setTasks([...tasks, newTask]);
   }
+
   function deleteTask(idDeleteTask) {
-    setTasks(tasks.filter(task => task.id !== idDeleteTask))
+    setTasks(tasks.filter((task) => task.id !== idDeleteTask));
   }
+
   function toggleTask(idIsCompleted) {
     setTasks(
-      tasks.map(task =>
-        task.id === idIsCompleted ? { ...task, isCompleted: !task.isCompleted } : task
-      )
-    )
+      tasks.map((task) =>
+        task.id === idIsCompleted
+          ? { ...task, isCompleted: !task.isCompleted }
+          : task,
+      ),
+    );
   }
   return (
     <div>
@@ -35,5 +44,6 @@ function App() {
       <TaskList tasks={tasks} onDelete={deleteTask} onToggle={toggleTask} />
       <TaskForm onAdd={addTask} />
     </div>
-  )}
-export default App
+  );
+}
+export default App;
